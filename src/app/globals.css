@@ -1,0 +1,166 @@
+
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f2f7f1;
+  color: #183b2b;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.main {
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: #ffffff;
+  border-bottom: 1px solid #dce9dc;
+}
+
+.logo {
+  color: #26734d;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.hero span {
+  color: #26734d;
+}
+
+.hero p {
+  color: #718477;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #dce9dc;
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 22px;
+  box-shadow: 0 8px 25px rgba(31, 75, 48, 0.06);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 21px;
+  color: #183b2b;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 9px 0 18px;
+  border: 1px solid #cbdccb;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  background: #fbfdfb;
+  color: #183b2b;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #26734d;
+  box-shadow: 0 0 0 3px rgba(38, 115, 77, 0.1);
+}
+
+.primary {
+  background: #26734d;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 13px 22px;
+  font-weight: bold;
+}
+
+.primary:hover {
+  background: #1d5c3d;
+}
+
+.secondary {
+  background: #e9f2e9;
+  color: #26734d;
+  border: none;
+  border-radius: 10px;
+  padding: 13px 20px;
+  margin-right: 8px;
+}
+
+.secondary:hover {
+  background: #d9eadb;
+}
+
+.result {
+  background: #edf6ed;
+  color: #183b2b;
+  padding: 18px;
+  border-radius: 12px;
+  white-space: pre-wrap;
+  line-height: 1.7;
+  margin-top: 15px;
+}
+
+.muted {
+  color: #718477;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .container {
+    margin: 20px auto;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .navbar {
+    padding: 16px 5%;
+  }
+}
