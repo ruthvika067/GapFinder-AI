@@ -96,14 +96,6 @@ GEMINI_API_KEY=your_gemini_api_key
 
 Replace the placeholder values with your actual credentials.
 
-### 4. Run the Application
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
 ## Future Enhancements
 
 - Personalized learning roadmaps.
@@ -114,7 +106,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Deployment
 
-The application can be deployed using **Vercel**. Configure the required environment variables in the Vercel project settings before deployment.
+The application can be deployed using **Vercel**. Configure the required environment variables in the Vercel project settings before deployment. Deployment Link https://gap-finder-ai-navy.vercel.app/
 
 ## Security
 
